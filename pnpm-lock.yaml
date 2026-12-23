@@ -28,13 +28,13 @@ importers:
         version: 3.1161.0(@aws-sdk/client-dynamodb@3.1161.0)
       '@hono/node-server':
         specifier: 2.1.6
-        version: 2.1.6(hono@4.13.16)
+        version: 2.1.6(hono@4.13.26)
       '@modelcontextprotocol/client':
         specifier: 2.4.0
         version: 2.4.0
       '@modelcontextprotocol/hono':
         specifier: 2.0.2
-        version: 2.0.2(@modelcontextprotocol/server@2.4.0)(hono@4.13.16)
+        version: 2.0.2(@modelcontextprotocol/server@2.4.0)(hono@4.13.26)
       '@modelcontextprotocol/server':
         specifier: 2.4.0
         version: 2.4.0
@@ -48,8 +48,8 @@ importers:
         specifier: 7.0.162
         version: 7.0.162(zod@4.6.7)
       hono:
-        specifier: 4.13.16
-        version: 4.13.16
+        specifier: 4.13.26
+        version: 4.13.26
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -1948,8 +1948,8 @@ packages:
   guid-typescript@1.0.9:
     resolution: {integrity: sha512-Y8T4vYhEfwJOTbouREvG+3XDsjr8E3kIr7uf+JZ0BYloFsttiHU0WfvANVsR7TxNUJa/WpCnw/Ino/p+DeBhBQ==}
 
-  hono@4.13.16:
-    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   import-meta-resolve@4.2.0:
@@ -3077,9 +3077,9 @@ snapshots:
 
   '@fontsource-variable/geist@5.3.0': {}
 
-  '@hono/node-server@2.1.6(hono@4.13.16)':
+  '@hono/node-server@2.1.6(hono@4.13.26)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.26
 
   '@huggingface/jinja@0.2.2': {}
 
@@ -3232,10 +3232,10 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.4.0)(hono@4.13.16)':
+  '@modelcontextprotocol/hono@2.0.2(@modelcontextprotocol/server@2.4.0)(hono@4.13.26)':
     dependencies:
       '@modelcontextprotocol/server': 2.4.0
-      hono: 4.13.16
+      hono: 4.13.26
 
   '@modelcontextprotocol/server@2.4.0':
     dependencies:
@@ -4016,7 +4016,7 @@ snapshots:
 
   guid-typescript@1.0.9: {}
 
-  hono@4.13.16: {}
+  hono@4.13.26: {}
 
   import-meta-resolve@4.2.0: {}
 
